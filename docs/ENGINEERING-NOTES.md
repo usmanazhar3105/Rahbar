@@ -159,3 +159,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Enforced regex pattern matching for prompt-override and jailbreak keywords before retrieval dispatch. -->
 <!-- Mateen: Context injection sanitization note -->
 <!-- Scans retrieved document passages and replaces malicious instruction phrases with safe redaction tokens. -->
+<!-- Mateen: Trace summary tool note -->
+<!-- CLI parses JSONL traces over sliding time windows, aggregating abstention rates and similarity histograms. -->
