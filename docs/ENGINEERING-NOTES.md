@@ -177,3 +177,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Implemented rahbar_top1_similarity histogram buckets to track semantic search confidence shifts. -->
 <!-- Mateen: JSONL formatting fix note -->
 <!-- Replaced pretty-printed multi-line trace logs with strict newline-delimited JSON for log ingestors. -->
+<!-- Mateen: Tracing unit tests note -->
+<!-- Added pytest coverage verifying all required JSON trace fields and SHA-256 deterministic hashing. -->
