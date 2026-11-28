@@ -207,3 +207,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Updated summarize_traces.py to stream lines generator-style to minimize memory footprint. -->
 <!-- Mateen: Hyperparameter logging note -->
 <!-- Appended provider, model, top_k, and temperature parameters to trace metadata object. -->
+<!-- Mateen: Appendix D documentation note -->
+<!-- Verified trace_tool.py terminal output and summarize_traces.py metrics for report appendix. -->
