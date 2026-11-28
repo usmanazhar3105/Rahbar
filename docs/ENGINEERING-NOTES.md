@@ -187,3 +187,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Standardized UUID generation across FastAPI middleware and passed request_id to retriever and LLM. -->
 <!-- Mateen: Trace prefix lookup note -->
 <!-- Enhanced trace_tool.py CLI to accept 8-character hex prefix matching against traces.jsonl. -->
+<!-- Mateen: Trace schema documentation note -->
+<!-- Documented required trace fields: collection_version, reranked_order, filters, and latency breakdown. -->
