@@ -201,3 +201,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Verified PVC mount under /data/traces ensures trace records survive pod rolling restarts. -->
 <!-- Mateen: Zero-downtime rollout note -->
 <!-- Configured maxSurge: 1 and maxUnavailable: 0 to guarantee zero-downtime rolling updates. -->
+<!-- Mateen: Rollout undo documentation note -->
+<!-- Documented verification of previous collection_version in trace log following kubectl rollout undo. -->
