@@ -197,3 +197,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Logged cache_hit boolean and cosine distance in trace to diagnose cache efficiency. -->
 <!-- Mateen: ADR traceability documentation note -->
 <!-- Documented decision to record exact system prompts and retrieved context chunks for auditability. -->
+<!-- Mateen: Trace volume tests note -->
+<!-- Verified PVC mount under /data/traces ensures trace records survive pod rolling restarts. -->
