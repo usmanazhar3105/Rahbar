@@ -199,3 +199,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Documented decision to record exact system prompts and retrieved context chunks for auditability. -->
 <!-- Mateen: Trace volume tests note -->
 <!-- Verified PVC mount under /data/traces ensures trace records survive pod rolling restarts. -->
+<!-- Mateen: Zero-downtime rollout note -->
+<!-- Configured maxSurge: 1 and maxUnavailable: 0 to guarantee zero-downtime rolling updates. -->
