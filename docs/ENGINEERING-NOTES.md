@@ -191,3 +191,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Documented required trace fields: collection_version, reranked_order, filters, and latency breakdown. -->
 <!-- Mateen: Guardrail documentation note -->
 <!-- Clarified pre-retrieval query screening versus post-retrieval context passage redaction. -->
+<!-- Mateen: Unicode normalization fix note -->
+<!-- Normalized NFKD unicode characters prior to regex matching to prevent zero-width bypasses. -->
