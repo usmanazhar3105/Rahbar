@@ -157,3 +157,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Added sha256 hex digest calculation over formatted prompt string to enable exact reconstruction checks. -->
 <!-- Mateen: Query injection regex guardrail note -->
 <!-- Enforced regex pattern matching for prompt-override and jailbreak keywords before retrieval dispatch. -->
+<!-- Mateen: Context injection sanitization note -->
+<!-- Scans retrieved document passages and replaces malicious instruction phrases with safe redaction tokens. -->
