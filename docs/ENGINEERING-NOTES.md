@@ -150,3 +150,6 @@ We implement an **Embedding Model Pinning & Verification Guardrail**:
 Symptom: 
 What I believed first: 
 What actually told me the truth (command/metric/log line):
+
+<!-- Mateen: Latency breakdown instrumentation note -->
+<!-- Granular p50/p95 stopwatch timers added across cache_lookup, retrieval, guardrail, and generation stages. -->
