@@ -179,3 +179,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Replaced pretty-printed multi-line trace logs with strict newline-delimited JSON for log ingestors. -->
 <!-- Mateen: Tracing unit tests note -->
 <!-- Added pytest coverage verifying all required JSON trace fields and SHA-256 deterministic hashing. -->
+<!-- Mateen: Guardrail unit tests note -->
+<!-- Validated that test injection inputs trigger rail actions and set answered_from_context=False. -->
