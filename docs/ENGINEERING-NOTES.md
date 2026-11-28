@@ -189,3 +189,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Enhanced trace_tool.py CLI to accept 8-character hex prefix matching against traces.jsonl. -->
 <!-- Mateen: Trace schema documentation note -->
 <!-- Documented required trace fields: collection_version, reranked_order, filters, and latency breakdown. -->
+<!-- Mateen: Guardrail documentation note -->
+<!-- Clarified pre-retrieval query screening versus post-retrieval context passage redaction. -->
