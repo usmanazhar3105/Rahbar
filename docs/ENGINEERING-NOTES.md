@@ -161,3 +161,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Scans retrieved document passages and replaces malicious instruction phrases with safe redaction tokens. -->
 <!-- Mateen: Trace summary tool note -->
 <!-- CLI parses JSONL traces over sliding time windows, aggregating abstention rates and similarity histograms. -->
+<!-- Mateen: Trace inspection tool note -->
+<!-- CLI tool loads trace by ID, rebuilds the exact system/user prompt, and validates the SHA-256 hash match. -->
