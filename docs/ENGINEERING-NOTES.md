@@ -167,3 +167,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Applied default-deny Ingress and Egress network policies, isolating internal pod communication. -->
 <!-- Mateen: CoreDNS egress policy note -->
 <!-- Added explicit egress rule to kube-system namespace on port 53 for cluster domain name resolution. -->
+<!-- Mateen: Chroma access control note -->
+<!-- Sealed Chroma StatefulSet port 8000 against direct frontend UI access, permitting only backend services. -->
