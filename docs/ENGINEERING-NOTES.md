@@ -209,3 +209,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Appended provider, model, top_k, and temperature parameters to trace metadata object. -->
 <!-- Mateen: Appendix D documentation note -->
 <!-- Verified trace_tool.py terminal output and summarize_traces.py metrics for report appendix. -->
+<!-- Mateen: Report Section 3.4 note -->
+<!-- Formatted live latency percentiles, top-1 similarity distribution, and five-step D5 trace diagnosis. -->
