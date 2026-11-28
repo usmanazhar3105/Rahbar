@@ -181,3 +181,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Added pytest coverage verifying all required JSON trace fields and SHA-256 deterministic hashing. -->
 <!-- Mateen: Guardrail unit tests note -->
 <!-- Validated that test injection inputs trigger rail actions and set answered_from_context=False. -->
+<!-- Mateen: Live threshold injection note -->
+<!-- ConfigMap environment variables override thresholds.yaml defaults without container rebuilds. -->
