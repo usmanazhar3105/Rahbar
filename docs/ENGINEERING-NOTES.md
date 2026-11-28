@@ -205,3 +205,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Documented verification of previous collection_version in trace log following kubectl rollout undo. -->
 <!-- Mateen: Streaming JSONL parser note -->
 <!-- Updated summarize_traces.py to stream lines generator-style to minimize memory footprint. -->
+<!-- Mateen: Hyperparameter logging note -->
+<!-- Appended provider, model, top_k, and temperature parameters to trace metadata object. -->
