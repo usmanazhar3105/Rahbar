@@ -165,3 +165,5 @@ What actually told me the truth (command/metric/log line):
 <!-- CLI tool loads trace by ID, rebuilds the exact system/user prompt, and validates the SHA-256 hash match. -->
 <!-- Mateen: Network policy hardening note -->
 <!-- Applied default-deny Ingress and Egress network policies, isolating internal pod communication. -->
+<!-- Mateen: CoreDNS egress policy note -->
+<!-- Added explicit egress rule to kube-system namespace on port 53 for cluster domain name resolution. -->
