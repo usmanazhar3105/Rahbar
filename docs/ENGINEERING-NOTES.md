@@ -173,3 +173,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Configured NetworkPolicy so that only authenticated API deployments can query port 6379. -->
 <!-- Mateen: Prometheus metrics note -->
 <!-- Added rahbar_injection_attempts_total metric on /metrics endpoint for security monitoring. -->
+<!-- Mateen: Top-1 similarity metrics note -->
+<!-- Implemented rahbar_top1_similarity histogram buckets to track semantic search confidence shifts. -->
