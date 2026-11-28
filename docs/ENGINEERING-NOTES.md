@@ -195,3 +195,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Normalized NFKD unicode characters prior to regex matching to prevent zero-width bypasses. -->
 <!-- Mateen: Semantic cache tracing note -->
 <!-- Logged cache_hit boolean and cosine distance in trace to diagnose cache efficiency. -->
+<!-- Mateen: ADR traceability documentation note -->
+<!-- Documented decision to record exact system prompts and retrieved context chunks for auditability. -->
