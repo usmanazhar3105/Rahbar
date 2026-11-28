@@ -169,3 +169,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Added explicit egress rule to kube-system namespace on port 53 for cluster domain name resolution. -->
 <!-- Mateen: Chroma access control note -->
 <!-- Sealed Chroma StatefulSet port 8000 against direct frontend UI access, permitting only backend services. -->
+<!-- Mateen: Redis cache isolation note -->
+<!-- Configured NetworkPolicy so that only authenticated API deployments can query port 6379. -->
