@@ -193,3 +193,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Clarified pre-retrieval query screening versus post-retrieval context passage redaction. -->
 <!-- Mateen: Unicode normalization fix note -->
 <!-- Normalized NFKD unicode characters prior to regex matching to prevent zero-width bypasses. -->
+<!-- Mateen: Semantic cache tracing note -->
+<!-- Logged cache_hit boolean and cosine distance in trace to diagnose cache efficiency. -->
