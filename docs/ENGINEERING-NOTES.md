@@ -211,3 +211,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Verified trace_tool.py terminal output and summarize_traces.py metrics for report appendix. -->
 <!-- Mateen: Report Section 3.4 note -->
 <!-- Formatted live latency percentiles, top-1 similarity distribution, and five-step D5 trace diagnosis. -->
+<!-- Mateen: Final contribution summary note -->
+<!-- Confirmed full verification of tracing, guardrails, network policy, and evaluation gates. -->
