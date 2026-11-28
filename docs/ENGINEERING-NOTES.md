@@ -153,3 +153,5 @@ What actually told me the truth (command/metric/log line):
 
 <!-- Mateen: Latency breakdown instrumentation note -->
 <!-- Granular p50/p95 stopwatch timers added across cache_lookup, retrieval, guardrail, and generation stages. -->
+<!-- Mateen: Trace prompt hash verification note -->
+<!-- Added sha256 hex digest calculation over formatted prompt string to enable exact reconstruction checks. -->
