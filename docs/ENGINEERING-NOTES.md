@@ -163,3 +163,5 @@ What actually told me the truth (command/metric/log line):
 <!-- CLI parses JSONL traces over sliding time windows, aggregating abstention rates and similarity histograms. -->
 <!-- Mateen: Trace inspection tool note -->
 <!-- CLI tool loads trace by ID, rebuilds the exact system/user prompt, and validates the SHA-256 hash match. -->
+<!-- Mateen: Network policy hardening note -->
+<!-- Applied default-deny Ingress and Egress network policies, isolating internal pod communication. -->
