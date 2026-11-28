@@ -183,3 +183,5 @@ What actually told me the truth (command/metric/log line):
 <!-- Validated that test injection inputs trigger rail actions and set answered_from_context=False. -->
 <!-- Mateen: Live threshold injection note -->
 <!-- ConfigMap environment variables override thresholds.yaml defaults without container rebuilds. -->
+<!-- Mateen: Request ID propagation note -->
+<!-- Standardized UUID generation across FastAPI middleware and passed request_id to retriever and LLM. -->
